@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://writelyra.github.io/sitemap.xml
